@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="C_Sharp_Laboratore.csproj" />
+  <Project Path="Lab01/Lab01.csproj" />
+</Solution>
